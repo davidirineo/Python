@@ -1,15 +1,3 @@
-# Importar el módulo tkinter con alias 'tk' para crear interfaces gráficas
-import tkinter as tk
-# Importar diálogos específicos de tkinter para abrir archivos y elegir colores
-from tkinter import filedialog, colorchooser
-# Importar clases de PIL para manejar imágenes
-from PIL import Image, ImageTk, EpsImagePlugin
-# Importar módulos matemáticos y de sistema operativo
-import math
-# Importar módulos en los cuales nos permite utilizar metodos para guardar y abrir nuestro proyecto
-import pickle 
-# Importar logging nos permite mostrar mensajes  en la terminal 
-import logging
 
 # Asegurarse de que Ghostscript esté instalado para manejar archivos PostScript
 # En algunos sistemas, puede ser necesario configurar la ruta a Ghostscript
